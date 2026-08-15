@@ -15,16 +15,17 @@ I build developer tools, native apps, live-data products, and small games for th
 
 ## Current Projects
 
-- 🧰 **[devtools](https://github.com/hminaya/devtools)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/devtools?style=flat-square&label=stars) — privacy-first developer tools that run entirely in your browser
-- 🎮 **[GameWobble](https://gamewobble.com/)** — play arcade games, puzzles, cards, classics, and quick games instantly in the browser
+- <img src="https://www.developers.do/favicon.svg" width="22" height="22" alt="devtools icon" align="center"> **[devtools](https://github.com/hminaya/devtools)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/devtools?style=flat-square&label=stars) — privacy-first developer tools that run entirely in your browser
+- <img src="https://gamewobble.com/apple-touch-icon.png" width="22" height="22" alt="GameWobble icon" align="center"> **[GameWobble](https://gamewobble.com/)** — play arcade games, puzzles, cards, classics, and quick games instantly in the browser
 - 🌎 **[Cielos.ai](https://cielos.ai/)** — live geospatial operations and controlled sharing from one private workspace
-- 🎯 **[DownRangeHQ](https://downrangehq.com/)** — free targets and drills, firearms dashboards, and range-management software · [ App Store](https://apps.apple.com/us/app/downrangehq-shot-timer/id6783020376)
-- 🤖 **[Agent Helper](https://agenthelper.developers.do/)** — keep your Mac awake, track coding-agent releases, and keep reusable prompts close · [ App Store](https://apps.apple.com/app/id6790419509)
-- 🌋 **[Terremoto](https://terremoto.developers.do/)** — live earthquakes on a fast, map-first interface · [ App Store](https://apps.apple.com/us/app/terremoto-earthquake/id1494423474) · [⊞ Microsoft Store](https://apps.microsoft.com/detail/9njzwzb7vl55?hl=en-US&gl=US)
-- 🔥 **[Incendio](https://incendio.developers.do/)** — current wildfire reports powered by the public NIFC WFIGS/IRWIN feed · [ App Store](https://apps.apple.com/app/id6799694275)
-- 📊 **[Silicon Scope](https://siliconscope.developers.do/)** — live CPU, memory, storage, network, battery, and benchmark data · *Coming soon*
+- <img src="https://downrangehq.com/apple-icon.png" width="22" height="22" alt="DownRangeHQ icon" align="center"> **[DownRangeHQ](https://downrangehq.com/)** — free targets and drills, firearms dashboards, and range-management software · [ App Store](https://apps.apple.com/us/app/downrangehq-shot-timer/id6783020376)
+- <img src="https://agenthelper.developers.do/assets/app-icon.png" width="22" height="22" alt="Agent Helper icon" align="center"> **[Agent Helper](https://agenthelper.developers.do/)** — keep your Mac awake, track coding-agent releases, and keep reusable prompts close · [ App Store](https://apps.apple.com/app/id6790419509)
+- <img src="https://terremoto.developers.do/assets/app-icon.svg" width="22" height="22" alt="Terremoto icon" align="center"> **[Terremoto](https://terremoto.developers.do/)** — live earthquakes on a fast, map-first interface · [ App Store](https://apps.apple.com/us/app/terremoto-earthquake/id1494423474) · [⊞ Microsoft Store](https://apps.microsoft.com/detail/9njzwzb7vl55?hl=en-US&gl=US)
+- <img src="https://incendio.developers.do/assets/app-icon.png" width="22" height="22" alt="Incendio icon" align="center"> **[Incendio](https://incendio.developers.do/)** — current wildfire reports powered by the public NIFC WFIGS/IRWIN feed · [ App Store](https://apps.apple.com/app/id6799694275)
+- <img src="https://siliconscope.developers.do/assets/app-icon.png" width="22" height="22" alt="Silicon Scope icon" align="center"> **[Silicon Scope](https://siliconscope.developers.do/)** — live CPU, memory, storage, network, battery, and benchmark data · *Coming soon*
 - 📈 **[data.developers.do](https://data.developers.do/)** — data experiments and dashboards for public metrics
-- <img src="https://mushin.dev/mushin-avatar-1-enso.png" width="22" height="22" alt="Mushin Code icon" align="center"> **[Mushin Code](https://mushin.dev/)** — an independent software studio making thoughtful games, tools, and apps for web and native platforms
+- <img src="https://americanfounding.developers.do/assets/icon-constitution.png" width="22" height="22" alt="American Founding Collection icon" align="center"> **[American Founding Collection](https://americanfounding.developers.do/)** — six focused study apps covering America's founding documents and debates
+- <img src="https://mushin.dev/mushin-avatar-1-enso.png" width="22" height="22" alt="Mushin Code icon" align="center"> **[Mushin Code](https://mushin.dev/)** — making thoughtful games, tools, and apps for web and native platforms
 
 ### GameWobble Apps
 
@@ -41,6 +42,15 @@ I build developer tools, native apps, live-data products, and small games for th
 - <img src="https://gamewobble.com/game-icons/wobble-blocks.png" width="22" height="22" alt="Wobble Blocks icon" align="center"> **[Wobble Blocks](https://gamewobble.com/games/wobble-blocks)** · [ App Store](https://apps.apple.com/us/app/wobble-blocks-gamewobble/id6794667161)
 - <img src="https://gamewobble.com/game-icons/wobble-woods.svg" width="22" height="22" alt="Wobble Woods icon" align="center"> **[Wobble Woods](https://gamewobble.com/games/wobble-woods)** · [ App Store](https://apps.apple.com/us/app/wobble-woods/id6795601497)
 - <img src="https://gamewobble.com/game-icons/woofdoku.png" width="22" height="22" alt="Woofdoku icon" align="center"> **[Woofdoku](https://gamewobble.com/games/woofdoku)** · [ App Store](https://apps.apple.com/us/app/woofdoku-gamewobble/id6790227585)
+
+### American Founding Collection
+
+- <img src="https://americanfounding.developers.do/assets/icon-declaration.png" width="22" height="22" alt="Declaration of Independence icon" align="center"> **Declaration of Independence** · [ App Store](https://apps.apple.com/app/id6761139631?ct=americanfounding-web)
+- <img src="https://americanfounding.developers.do/assets/icon-constitution.png" width="22" height="22" alt="The Constitution icon" align="center"> **The Constitution** · [ App Store](https://apps.apple.com/app/id6759991849?ct=americanfounding-web)
+- <img src="https://americanfounding.developers.do/assets/icon-federalist.png" width="22" height="22" alt="The Federalist Papers icon" align="center"> **The Federalist Papers** · [ App Store](https://apps.apple.com/app/id1495901222?ct=americanfounding-web)
+- <img src="https://americanfounding.developers.do/assets/icon-antifederalist.png" width="22" height="22" alt="The Anti-Federalist Papers icon" align="center"> **The Anti-Federalist Papers** · [ App Store](https://apps.apple.com/app/id6759847645?ct=americanfounding-web)
+- <img src="https://americanfounding.developers.do/assets/icon-bill-of-rights.png" width="22" height="22" alt="Bill of Rights icon" align="center"> **Bill of Rights** · [ App Store](https://apps.apple.com/app/id6782193111?ct=americanfounding-web)
+- <img src="https://americanfounding.developers.do/assets/icon-enumerated-powers.png" width="22" height="22" alt="Enumerated Powers icon" align="center"> **Enumerated Powers** · *Coming soon*
 
 ### Other
 

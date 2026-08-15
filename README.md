@@ -24,6 +24,7 @@ I build developer tools, native apps, live-data products, and small games for th
 - 🔥 **[Incendio](https://incendio.developers.do/)** — current wildfire reports powered by the public NIFC WFIGS/IRWIN feed · [ App Store](https://apps.apple.com/app/id6799694275)
 - 📊 **[Silicon Scope](https://siliconscope.developers.do/)** — live CPU, memory, storage, network, battery, and benchmark data · *Coming soon*
 - 📈 **[data.developers.do](https://data.developers.do/)** — data experiments and dashboards for public metrics
+- <img src="https://mushin.dev/mushin-avatar-1-enso.png" width="22" height="22" alt="Mushin Code icon" align="center"> **[Mushin Code](https://mushin.dev/)** — an independent software studio making thoughtful games, tools, and apps for web and native platforms
 
 ### GameWobble Apps
 

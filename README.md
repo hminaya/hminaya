@@ -47,6 +47,11 @@ I build developer tools, native apps, live-data products, and small games for th
 - 🇩🇴 **[SDQ](https://github.com/hminaya/SDQ)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/SDQ?style=flat-square&label=stars) — jQuery validation and input formatting for Dominican identity documents
 - 🛂 **[visa](https://github.com/hminaya/visa)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/visa?style=flat-square&label=stars) — transform U.S. visa issuance data into reusable datasets
 - ⏱️ **[Util.Hora.js](https://github.com/hminaya/Util.Hora.js)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/Util.Hora.js?style=flat-square&label=stars) — small JavaScript utilities for working with hour and minute values
+- 🌐 **[DevDomWeb](https://github.com/hminaya/DevDomWeb)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/DevDomWeb?style=flat-square&label=stars) — the Developers Dominicanos community website
+- 🤖 **[DevDomSocialAppAndroid](https://github.com/hminaya/DevDomSocialAppAndroid)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/DevDomSocialAppAndroid?style=flat-square&label=stars) — Developers Dominicanos community app for Android
+- ⊞ **[DevDomSocialAppWP7](https://github.com/hminaya/DevDomSocialAppWP7)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/DevDomSocialAppWP7?style=flat-square&label=stars) — Developers Dominicanos community app for Windows Phone 7
+- 📱 **[DevDomSocialAppBB](https://github.com/hminaya/DevDomSocialAppBB)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/DevDomSocialAppBB?style=flat-square&label=stars) — Developers Dominicanos community app for BlackBerry OS
+-  **[DevDomSocialAppiOS](https://github.com/hminaya/DevDomSocialAppiOS)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/DevDomSocialAppiOS?style=flat-square&label=stars) — Developers Dominicanos community app for iOS
 
 ## Connect
 

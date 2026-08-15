@@ -24,7 +24,7 @@ I build developer tools, native apps, live-data products, and small games for th
 - <img src="https://incendio.developers.do/assets/app-icon.png" width="22" height="22" alt="Incendio icon" align="center"> **[Incendio](https://incendio.developers.do/)** — current wildfire reports powered by the public NIFC WFIGS/IRWIN feed · [ App Store](https://apps.apple.com/app/id6799694275)
 - <img src="https://siliconscope.developers.do/assets/app-icon.png" width="22" height="22" alt="Silicon Scope icon" align="center"> **[Silicon Scope](https://siliconscope.developers.do/)** — live CPU, memory, storage, network, battery, and benchmark data · *Coming soon*
 - 📈 **[data.developers.do](https://data.developers.do/)** — data experiments and dashboards for public metrics
-- <img src="https://americanfounding.developers.do/assets/icon-constitution.png" width="22" height="22" alt="American Founding Collection icon" align="center"> **[American Founding Collection](https://americanfounding.developers.do/)** — six focused study apps covering America's founding documents and debates
+- <img src="https://americanfounding.developers.do/assets/icon-constitution.png" width="22" height="22" alt="American Founding Collection icon" align="center"> **[American Founding Collection](https://americanfounding.developers.do/)** — focused study apps covering America's founding documents, debates, and civic knowledge
 - <img src="https://mushin.dev/mushin-avatar-1-enso.png" width="22" height="22" alt="Mushin Code icon" align="center"> **[Mushin Code](https://mushin.dev/)** — making thoughtful games, tools, and apps for web and native platforms
 
 ### GameWobble Apps
@@ -51,6 +51,7 @@ I build developer tools, native apps, live-data products, and small games for th
 - <img src="https://americanfounding.developers.do/assets/icon-antifederalist.png" width="22" height="22" alt="The Anti-Federalist Papers icon" align="center"> **The Anti-Federalist Papers** · [ App Store](https://apps.apple.com/app/id6759847645?ct=americanfounding-web)
 - <img src="https://americanfounding.developers.do/assets/icon-bill-of-rights.png" width="22" height="22" alt="Bill of Rights icon" align="center"> **Bill of Rights** · [ App Store](https://apps.apple.com/app/id6782193111?ct=americanfounding-web)
 - <img src="https://americanfounding.developers.do/assets/icon-enumerated-powers.png" width="22" height="22" alt="Enumerated Powers icon" align="center"> **Enumerated Powers** · *Coming soon*
+- <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/2f/4c/8b2f4c1d-94a0-8a70-50fa-00c47701e329/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg" width="22" height="22" alt="Citizenship Test Prep icon" align="center"> **Citizenship Test Prep** · [ App Store](https://apps.apple.com/us/app/citizenship-test-prep/id6758254078)
 
 ### Other
 
@@ -58,6 +59,9 @@ I build developer tools, native apps, live-data products, and small games for th
 - 🇩🇴 **[SDQ](https://github.com/hminaya/SDQ)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/SDQ?style=flat-square&label=stars) — jQuery validation and input formatting for Dominican identity documents
 - 🛂 **[visa](https://github.com/hminaya/visa)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/visa?style=flat-square&label=stars) — transform U.S. visa issuance data into reusable datasets
 - ⏱️ **[Util.Hora.js](https://github.com/hminaya/Util.Hora.js)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/Util.Hora.js?style=flat-square&label=stars) — small JavaScript utilities for working with hour and minute values
+- <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/f5/af/f1f5af59-ef85-c1e1-372f-d106f7d04503/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg" width="22" height="22" alt="CCMA Exam Prep icon" align="center"> **CCMA Exam Prep** · [ App Store](https://apps.apple.com/us/app/ccma-exam-prep/id6758587083)
+- <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/b9/cf/7ab9cf37-8931-ff61-5ce6-490ab8d41c21/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg" width="22" height="22" alt="Part 107 Quiz Prep icon" align="center"> **Part 107 Quiz Prep: FAA Test** · [ App Store](https://apps.apple.com/us/app/part-107-quiz-prep-faa-test/id6758277698)
+- <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/99/98/6e999885-488c-ad12-7a31-5759f0515a0a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg" width="22" height="22" alt="Phlebotomy CPT Exam Prep icon" align="center"> **Phlebotomy CPT Exam Prep** · [ App Store](https://apps.apple.com/us/app/phlebotomy-cpt-exam-prep/id6758586662)
 - 🌐 **[DevDomWeb](https://github.com/hminaya/DevDomWeb)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/DevDomWeb?style=flat-square&label=stars) — the Developers Dominicanos community website
 - 🤖 **[DevDomSocialAppAndroid](https://github.com/hminaya/DevDomSocialAppAndroid)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/DevDomSocialAppAndroid?style=flat-square&label=stars) — Developers Dominicanos community app for Android
 - ⊞ **[DevDomSocialAppWP7](https://github.com/hminaya/DevDomSocialAppWP7)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/DevDomSocialAppWP7?style=flat-square&label=stars) — Developers Dominicanos community app for Windows Phone 7

@@ -1,21 +1,57 @@
-# Hector Minaya
+# Hi, I'm Hector 👋
 
-Hi!👋. I'm a software developer with over 20 years of experience. If you'd like to get in touch reach out through 👇
+📍 **United States** | 🛠️ **Software engineer** | 🤖 **Building useful products with AI**
 
-* <img width="12" height="12" src="https://image.flaticon.com/icons/svg/733/733579.svg"> [@HectorMinaya](https://twitter.com/HectorMinaya)
-* <img width="12" height="12" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEyS59nqiMsivC84scpTSqMGcywCS6IvDs0HYPSCHO3qK6kbHI&s"> [hminaya](https://dev.to/hminaya)
-* <img width="12" height="12" src="https://image.flaticon.com/icons/svg/25/25471.svg"> [hminaya](https://github.com/hminaya)
-* <img width="12" height="12" src="https://image.flaticon.com/icons/svg/2111/2111628.svg"> [HectorMinaya](https://stackoverflow.com/users/177394/hminaya)
-* <img width="12" height="12" src="https://image.flaticon.com/icons/svg/174/174858.svg"> [hminaya](https://medium.com/@hminaya)
+I build developer tools, native apps, live-data products, and small games for the web.
 
-## Just having fun
-* Terremoto 📱 [iOS](https://apps.apple.com/us/app/terremoto-earthquake/id1494423474?ls=1) / [Android](https://play.google.com/store/apps/details?id=com.hminaya.terremoto) / UWP / [Amazon](https://www.amazon.com/gp/product/B0841SBY3G)
-* Machete Hard Enduro 📱 [iOS](https://apps.apple.com/us/app/mhe/id1493135269?ls=1) / [Android](https://play.google.com/store/apps/details?id=com.machetehardenduro.pro)
-* Moneda 💻 [npm](https://www.npmjs.com/package/moneda-cli)
-* Visa Dataset 💻 [repo](https://github.com/hminaya/visa)
+![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![C%23](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
+![AI](https://img.shields.io/badge/-AI-121212?style=flat-square&logo=openai&logoColor=white)
+![Web](https://img.shields.io/badge/-Web-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)
 
-## 3 Favorite Languages
+## Current Projects
 
-* C#
-* Ruby
-* JavaScript
+- 🧰 **[devtools](https://github.com/hminaya/devtools)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/devtools?style=flat-square&label=stars) — privacy-first developer tools that run entirely in your browser
+- 🎮 **[GameWobble](https://gamewobble.com/)** — play arcade games, puzzles, cards, classics, and quick games instantly in the browser
+- 🌎 **[Cielos.ai](https://cielos.ai/)** — live geospatial operations and controlled sharing from one private workspace
+- 🎯 **[DownRangeHQ](https://downrangehq.com/)** — free targets and drills, firearms dashboards, and range-management software · [ App Store](https://apps.apple.com/us/app/downrangehq-shot-timer/id6783020376)
+- 🤖 **[Agent Helper](https://agenthelper.developers.do/)** — keep your Mac awake, track coding-agent releases, and keep reusable prompts close · [ App Store](https://apps.apple.com/app/id6790419509)
+- 🌋 **[Terremoto](https://terremoto.developers.do/)** — live earthquakes on a fast, map-first interface · [ App Store](https://apps.apple.com/us/app/terremoto-earthquake/id1494423474) · [⊞ Microsoft Store](https://apps.microsoft.com/detail/9njzwzb7vl55?hl=en-US&gl=US)
+- 🔥 **[Incendio](https://incendio.developers.do/)** — current wildfire reports powered by the public NIFC WFIGS/IRWIN feed · [ App Store](https://apps.apple.com/app/id6799694275)
+- 📊 **[Silicon Scope](https://siliconscope.developers.do/)** — live CPU, memory, storage, network, battery, and benchmark data · *Coming soon*
+- 📈 **[data.developers.do](https://github.com/hminaya/data.developers.do)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/data.developers.do?style=flat-square&label=stars) — data experiments and dashboards for public metrics
+
+### GameWobble Apps
+
+- 🧪 **[Ball Sort](https://gamewobble.com/games/ball-sort)** · [ App Store](https://apps.apple.com/us/app/ball-sort-gamewobble/id6794882445)
+- 🍌 **[Banana Barrage](https://gamewobble.com/games/banana-barrage)** · [ App Store](https://apps.apple.com/us/app/banana-barrage-gamewobble/id6792137598)
+- 🧱 **[Breakout](https://gamewobble.com/games/breakout)** · [ App Store](https://apps.apple.com/us/app/breakout-gamewobble/id6790227373)
+- 🎨 **[ColorPop Calculator](https://gamewobble.com/games/colorpop-calculator)** · [ App Store](https://apps.apple.com/gh/app/colorpop-calculator/id6785313208)
+- 🎵 **[Melody Island](https://gamewobble.com/games/melody-island)** · [ App Store](https://apps.apple.com/gh/app/pialo-melody-island/id6785279265)
+- 🏓 **[Pong](https://gamewobble.com/games/pong)** · [ App Store](https://apps.apple.com/us/app/wobble-pong/id6796429965)
+- 🚗 **[Road Cross](https://gamewobble.com/games/road-cross)** · [ App Store](https://apps.apple.com/us/app/road-cross-gamewobble/id6791007435)
+- 🚀 **[Space Shooter](https://gamewobble.com/games/space-shooter)** · [ App Store](https://apps.apple.com/us/app/space-shooter-gamewobble/id6789330094) · [⊞ Microsoft Store](https://apps.microsoft.com/detail/9PKB6D5ZN0GF)
+- 🏗️ **[Stack Tower](https://gamewobble.com/games/stack-tower)** · [ App Store](https://apps.apple.com/us/app/stack-tower-gamewobble/id6788441574)
+- 🎯 **[Wobble Arrows](https://gamewobble.com/games/wobble-arrows)** · [ App Store](https://apps.apple.com/us/app/wobble-arrows/id6794950645)
+- 🧱 **[Wobble Blocks](https://gamewobble.com/games/wobble-blocks)** · [ App Store](https://apps.apple.com/us/app/wobble-blocks-gamewobble/id6794667161)
+- 🌲 **[Wobble Woods](https://gamewobble.com/games/wobble-woods)** · [ App Store](https://apps.apple.com/us/app/wobble-woods/id6795601497)
+- 🐶 **[Woofdoku](https://gamewobble.com/games/woofdoku)** · [ App Store](https://apps.apple.com/us/app/woofdoku-gamewobble/id6790227585)
+
+### Other
+
+- 💰 **[moneda-cli](https://github.com/hminaya/moneda-cli)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/moneda-cli?style=flat-square&label=stars) — track cryptocurrency prices from the command line
+- 🇩🇴 **[SDQ](https://github.com/hminaya/SDQ)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/SDQ?style=flat-square&label=stars) — jQuery validation and input formatting for Dominican identity documents
+- 🛂 **[visa](https://github.com/hminaya/visa)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/visa?style=flat-square&label=stars) — transform U.S. visa issuance data into reusable datasets
+- ⏱️ **[Util.Hora.js](https://github.com/hminaya/Util.Hora.js)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/Util.Hora.js?style=flat-square&label=stars) — small JavaScript utilities for working with hour and minute values
+
+## Connect
+
+[![X](https://img.shields.io/badge/-@HectorMinaya-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/HectorMinaya)
+[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/hminaya)
+[![Stack Overflow](https://img.shields.io/badge/-hminaya-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/177394/hminaya)
+[![DEV](https://img.shields.io/badge/-hminaya-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/hminaya)
+[![Medium](https://img.shields.io/badge/-@hminaya-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@hminaya)

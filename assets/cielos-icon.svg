@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-labelledby="title">
+  <title id="title">Cielos.ai</title>
+  <defs>
+    <linearGradient id="cielos-gradient" x1="1" y1="23" x2="23" y2="1" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a4fc4"/>
+      <stop offset="1" stop-color="#2e9dff"/>
+    </linearGradient>
+  </defs>
+  <rect width="24" height="24" rx="5.5" fill="url(#cielos-gradient)"/>
+  <path d="M4.2 10.8 20 3.7l-7.2 15.8-1.7-6.6-6.9-2.1Z" fill="#fff" stroke="#fff" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

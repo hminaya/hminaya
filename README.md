@@ -55,7 +55,7 @@ I build developer tools, native apps, live-data products, and small games for th
 - <img src="https://americanfounding.developers.do/assets/icon-enumerated-powers.png" width="22" height="22" alt="Enumerated Powers icon" align="center"> **Enumerated Powers** · *Coming soon*
 - <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/2f/4c/8b2f4c1d-94a0-8a70-50fa-00c47701e329/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg" width="22" height="22" alt="Citizenship Test Prep icon" align="center"> **Citizenship Test Prep** · [ App Store](https://apps.apple.com/us/app/citizenship-test-prep/id6758254078)
 
-### Other
+## Other
 
 - 💰 **[moneda-cli](https://github.com/hminaya/moneda-cli)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/moneda-cli?style=flat-square&label=stars) — track cryptocurrency prices from the command line
 - 🇩🇴 **[SDQ](https://github.com/hminaya/SDQ)** ![GitHub stars](https://img.shields.io/github/stars/hminaya/SDQ?style=flat-square&label=stars) — jQuery validation and input formatting for Dominican identity documents
